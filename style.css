@@ -1,0 +1,352 @@
+body {
+    position: relative; 
+    height: 100vh; 
+    background-color: #0D1011;
+    color: white; 
+    font-family: sans-serif; 
+    margin: 0; 
+}
+
+h1 {
+    position: absolute;
+    top: 20px;  
+    left: 60px;  
+    font-size: 60px; 
+    color: #CCCCCC;
+    font-weight: 1000;
+    width: 400px;
+}
+
+#intro-text {
+    position: absolute;
+    top: 50px; 
+    right: 230px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #CCCCCC;
+    line-height: 1.6;
+    width: 600px;
+}
+
+/* 2. 트리거 이미지 스타일 (image1 ~ image4) */
+#image1, #image2, #image3, #image4 {
+    position: absolute;
+    width: 130px; 
+    transition: filter 0.3s ease;
+    cursor: pointer;
+}
+#image1 { top: 750px; left: 620px; z-index: 2; }
+#image2 { top: 470px; left: 1440px; z-index: 2; }
+#image3 { top: 450px; left: 660px; z-index: 2; }
+#image4 { top: 570px; left: 500px; z-index: 4; }
+
+#image1:hover, #image2:hover, #image3:hover, #image4:hover {
+    filter: invert(1); 
+    z-index: 10; 
+}
+
+/* 3. 큰 원 도형 스타일 (circle1 ~ circle5) */
+#circle1, #circle2, #circle3, #circle4, #circle5 {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid #CCCCCC; 
+    z-index: -1;
+}
+#circle1 { top: 220px; left: 90px; width: 700px; height: 550px; }
+#circle2 { top: 350px; left: 650px; width: 400px; height: 300px; }
+#circle3 { top: 350px; left: 900px; width: 500px; height: 300px; }
+#circle4 { top: 260px; left: 1200px; width: 500px; height: 500px; }
+#circle5 { top: 670px; left: 300px; width: 500px; height: 250px; }
+
+/* 4. 텍스트 라벨 스타일 (text1 ~ text7) */
+#text1, #text2, #text3, #text4, #text5 {
+    position: absolute;
+    font-size: 20px;
+    font-weight: 800;
+    color: #CCCCCC;
+    background-color: #0D1011;
+    padding: 20px;
+}
+#text1 { top: 190px; left: 410px; }
+#text2 { top: 320px; left: 815px; }
+#text3 { top: 320px; left: 1100px; }
+#text4 { top: 230px; left: 1420px; }
+#text5 { top: 640px; left: 510px; z-index: 3; }
+
+#text6, #text7 {
+    position: absolute;
+    font-size: 20px;
+    font-weight: 800;
+    color: #CCCCCC;
+    background-color: #0D1011;
+    padding: 10px;
+}
+#text6 { top:405px; left: 1275px; }
+#text7 { top:395px; left: 1595px; }
+
+/* 5. 작은 점 원 스타일 (circle6 ~ circle42) */
+/* [가장 크게 정리된 부분] */
+#circle6, #circle7, #circle8, #circle9, #circle10, 
+#circle11, #circle12, #circle13, #circle14, #circle15, 
+#circle16, #circle17, #circle18, #circle19, #circle20, 
+#circle21, #circle22, #circle23, #circle24, #circle25, 
+#circle26, #circle27, #circle28, #circle29, #circle30, 
+#circle31, #circle32, #circle33, #circle34, #circle35, 
+#circle36, #circle37, #circle38, #circle39, #circle40, 
+#circle41, #circle42 {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #CCCCCC;
+    border-radius: 50%;
+    
+    /* 👇 [수정됨] -1에서 1로 변경 (클릭 가능하게) */
+    z-index: 1; 
+    
+    /* 👇 [추가됨] 손가락 모양 커서 */
+    cursor: pointer; 
+}
+/* (작은 원 개별 위치 - 수정 없음) */
+#circle6 { top: 360px; left: 230px; }
+#circle7 { top: 460px; left: 230px; }
+#circle8 { top: 510px; left: 230px; }
+#circle9 { top: 560px; left: 230px; }
+#circle10 { top: 610px; left: 230px; }
+#circle11 { top: 410px; left: 280px; }
+#circle12 { top: 410px; left: 330px; }
+#circle13 { top: 460px; left: 280px; }
+#circle14 { top: 610px; left: 330px; }
+#circle15 { top: 660px; left: 330px; }
+#circle16 { top: 610px; left: 430px; }
+#circle17 { top: 610px; left: 480px; }
+#circle18 { top: 560px; left: 430px; }
+#circle19 { top: 460px; left: 430px; }
+#circle20 { top: 310px; left: 430px; }
+#circle21 { top: 310px; left: 480px; }
+#circle22 { top: 360px; left: 480px; }
+#circle23 { top: 360px; left: 530px; }
+#circle24 { top: 800px; left: 430px; }
+#circle25 { top: 850px; left: 480px; }
+#circle26 { top: 850px; left: 530px; }
+#circle27 { top: 800px; left: 530px; }
+#circle28 { top: 560px; left: 730px; }
+#circle29 { top: 560px; left: 830px; }
+#circle30 { top: 510px; left: 980px; }
+#circle31 { top: 460px; left: 980px; }
+#circle32 { top: 460px; left: 1080px; }
+#circle33 { top: 410px; left: 1080px; }
+#circle34 { top: 510px; left: 1330px; }
+#circle35 { top: 360px; left: 1400px; }
+#circle36 { top: 360px; left: 1450px; }
+#circle37 { top: 410px; left: 1400px; }
+#circle38 { top: 410px; left: 1550px; }
+#circle39 { top: 360px; left: 1600px; }
+#circle40 { top: 610px; left: 1450px; }
+#circle41 { top: 710px; left: 1450px; }
+#circle42 { top: 610px; left: 1500px; }
+
+/* 6. 특별 원 스타일 (dashed) */
+#circle43, #circle44 {
+    position: absolute;
+    border: 2px dashed #CCCCCC;
+    border-radius: 50%;
+    z-index: -1; /* (이 원들은 클릭 안 하니까 -1 유지) */
+}
+#circle43 { top: 420px; left: 1225px; width: 150px; height: 150px; }
+#circle44 { top: 410px; left: 1570px; width: 100px; height: 180px; }
+
+/* 7. 팝업 박스 공통 스타일 (Class 기반) */
+.popup-box {
+    display: none; 
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    width: 400px;
+    height: 600px;
+    background-color: #0D1111; 
+    border: 1px solid rgb(255, 0, 0);
+    padding: 30px;
+    box-sizing: border-box; 
+    position: relative; 
+}
+.popup-box.show {
+    display: block;
+}
+.popup-image {
+    position: absolute;
+    top: 5px;
+    left: 25px;
+    width: 350px;
+    height: auto; 
+}
+.popup-text {
+    position: absolute;
+    top: 270px;
+    left: 30px;
+    right: 30px;
+    color: rgb(255, 0, 0);
+    margin: 0;
+    overflow-y: auto; 
+    font-size: 13.5px;
+    font-weight: 350;
+    line-height: 1.7;
+    white-space: pre-wrap; 
+}
+.popup-text b {
+    font-size: 1.3em;
+    font-weight: 800; 
+}
+.close-button {
+    position: absolute; 
+    top: 5px;
+    right: 10px; 
+    font-size: 30px;
+    color: rgb(255, 0, 0); 
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border-radius: 50%;
+    width: 40px; 
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.close-button:hover {
+    transform: scale(1.2);
+}
+
+/* 8. 직선 스타일 (line1, line2) */
+#line1, #line2, #line3 {
+    position: absolute;
+    height: 10px; 
+    background-color: rgb(255, 0, 0);
+    z-index: 2; 
+    cursor: pointer; 
+    transition: filter 0.3s ease;
+}
+#line1 { top: 713px; left: 1470px; width: 400px; }
+#line2 { top: 713px; left: 3px; width: 1440px; }
+#line3 { top: 580px; left: 10px; width: 1100px; }
+
+#line1:hover, #line2:hover, #line3:hover {
+    filter: invert(1); 
+    z-index: 10;
+}
+
+/* 9. 타임라인 박스 스타일 */
+.timeline-box {
+    position: absolute; 
+    background-color: transparent;
+    border: 1px solid #CCCCCC;      
+    color: #CCCCCC;
+    border-radius: 50px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    font-size: 19px;
+    font-weight: 900;
+}
+.timeline-box:hover {
+    background-color: #CCCCCC; 
+    color: #0D1011;
+}
+#timeline-box-1 { bottom: 40px; right: 370px; width: 130px; height: 50px; }
+#timeline-box-2 { bottom: 40px; right: 220px; width: 130px; height: 50px; }
+#timeline-box-3 { bottom: 40px; right: 70px; width: 130px; height: 50px; }
+
+/* 10. 1920년대 이미지 컨테이너 스타일 */
+#images-1920s-container {
+    display: none; 
+}
+#images-1920s-container.visible {
+    display: block; 
+    z-index: 5; 
+}
+
+#img-1920s-1, #img-1920s-2, #img-1920s-3, #img-1920s-4, #img-1920s-5 {
+    position: absolute;
+    z-index: 3; 
+    transition: filter 0.3s ease; 
+    cursor: pointer;
+}
+#img-1920s-1 { top: 650px; left: 1395px; width: 130px; }
+#img-1920s-2 { top: 455px; left: 1215px; width: 130px; }
+#img-1920s-3 { top: 400px; left: 500px; width: 130px; }
+#img-1920s-4 { top: 280px; left: 550px; width: 170px; }
+#img-1920s-5 { top: 530px; left: 1070px; width: 130px; }
+
+#img-1920s-1:hover,
+#img-1920s-2:hover,
+#img-1920s-3:hover,
+#img-1920s-4:hover,
+#img-1920s-5:hover {
+    filter: invert(1); 
+    z-index: 11;
+}
+
+/* 11. 1930년대 이미지 컨테이너 스타일 */
+#images-1930s-container {
+    display: none; 
+}
+#images-1930s-container.visible {
+    display: block; 
+    z-index: 5;
+}
+
+#img-1930s-1 {
+    position: absolute;
+    top: 480px;  
+    left: 300px;
+    width: 110px;
+    z-index: 3;
+    transition: filter 0.3s ease; 
+    cursor: pointer;
+}
+#img-1930s-2 {
+    position: absolute;
+    top: 600px; 
+    left: 1520px; 
+    width: 110px; 
+    z-index: 3;
+    transition: filter 0.3s ease; 
+    cursor: pointer;
+}
+
+#img-1930s-1:hover,
+#img-1930s-2:hover {
+    filter: invert(1); 
+    z-index: 11;
+}
+
+#extra-image-1 {
+    position: absolute;
+    top: 20px;  
+    left: 1600px; 
+    width: 150px; 
+    z-index: 5; 
+}
+
+#hover-image-box {
+    display: none; 
+    position: fixed; 
+    background-color: #0D1011; /* (배경색은 유지) */
+    z-index: 9999; 
+    pointer-events: none; 
+    border-radius: 10px;
+    
+    /* [삭제] width, height, border, overflow */
+}
+#hover-image-preview {
+    /* [수정] 이미지 본래 비율로, 최대 크기 제한 */
+    max-width: 200px;   /* (✅ 프리뷰 최대 너비 조절) */
+    max-height: 200px;  /* (✅ 프리뷰 최대 높이 조절) */
+    width: auto;
+    height: auto;
+    display: block;
+    
+    /* [삭제] width: 100%, height: 100%, object-fit */
+}
